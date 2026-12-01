@@ -1,0 +1,1144 @@
+{
+ "repo": "https://github.com/lucifercon1-hue/honkai-express-pic",
+ "tag": "v1.0",
+ "base_tag": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0",
+ "base_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main",
+ "format": "webp q92",
+ "count": 42,
+ "characters": [
+  {
+   "char": "三月七",
+   "en": "March 7th",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "三月七/三月七_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 173118,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "三月七/三月七_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 63102,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "乱破",
+   "en": "Rappa",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "乱破/乱破_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 188988,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "乱破/乱破_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 62854,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "云璃",
+   "en": "Yunli",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "云璃/云璃_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 157512,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "云璃/云璃_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 61296,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "佩拉",
+   "en": "Pela",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "佩拉/佩拉_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 168080,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "佩拉/佩拉_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 57472,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "停云",
+   "en": "Tingyun",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "停云/停云_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 159548,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "停云/停云_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 57752,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "刻律德菈",
+   "en": "Cerydra",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "刻律德菈/刻律德菈_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 224220,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "刻律德菈/刻律德菈_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 74778,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "卡夫卡",
+   "en": "Kafka",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "卡夫卡/卡夫卡_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 193976,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "卡夫卡/卡夫卡_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 50362,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "可可利亚",
+   "en": "Cocolia",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "可可利亚/可可利亚_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 184810,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "可可利亚/可可利亚_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 60618,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "大丽花",
+   "en": "The Dahlia (Constance)",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "大丽花/大丽花_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 173496,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "大丽花/大丽花_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 50936,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "姬子",
+   "en": "Himeko",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "姬子/姬子_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 159178,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "姬子/姬子_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 58376,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "寒鸦",
+   "en": "Hanya",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "寒鸦/寒鸦_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 220628,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "寒鸦/寒鸦_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 68654,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "布洛妮娅",
+   "en": "Bronya",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "布洛妮娅/布洛妮娅_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 168016,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "布洛妮娅/布洛妮娅_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 51652,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "希露瓦",
+   "en": "Serval",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "希露瓦/希露瓦_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 194918,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "希露瓦/希露瓦_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 72306,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "昔涟",
+   "en": "Cyrene",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "昔涟/昔涟_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 136344,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "昔涟/昔涟_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 49122,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "流萤",
+   "en": "Firefly",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "流萤/流萤_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 161552,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "流萤/流萤_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 57822,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "海瑟音",
+   "en": "Hysilens (Helektra)",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "海瑟音/海瑟音_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 189832,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "海瑟音/海瑟音_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 67340,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "爻光",
+   "en": "Yao Guang",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "爻光/爻光_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 198674,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "爻光/爻光_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 59482,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "玲可",
+   "en": "Lynx",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "玲可/玲可_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 186022,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "玲可/玲可_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 72186,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "真珠",
+   "en": "Pearl",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "真珠/真珠_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 211392,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "真珠/真珠_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 68084,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "知更鸟",
+   "en": "Robin",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "知更鸟/知更鸟_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 165928,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "知更鸟/知更鸟_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 60708,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "符玄",
+   "en": "Fu Xuan",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "符玄/符玄_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 206466,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "符玄/符玄_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 74032,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "绯英",
+   "en": "Evanescia",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "绯英/绯英_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 211516,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "绯英/绯英_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 69116,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "缇宁",
+   "en": "Trinnon",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "缇宁/缇宁_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 277162,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "缇宁/缇宁_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 86866,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "缇安",
+   "en": "Trianne",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "缇安/缇安_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 277162,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "缇安/缇安_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 86866,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "缇宝",
+   "en": "Tribbie (Tribios)",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "缇宝/缇宝_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 177436,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "缇宝/缇宝_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 73974,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "艾丝妲",
+   "en": "Asta",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "艾丝妲/艾丝妲_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 177762,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "艾丝妲/艾丝妲_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 63542,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "芙丽莲",
+   "en": "Frieren",
+   "work": "葬送的芙莉莲 / Frieren: Beyond Journey's End（原作 山田钟人・作画 アベツカサ）",
+   "portrait": {
+    "path": "芙丽莲/芙丽莲_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 186152,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "芙丽莲/芙丽莲_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 51884,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "花火",
+   "en": "Sparkle",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "花火/花火_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 207074,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "花火/花火_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 76106,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "藿藿",
+   "en": "Huohuo",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "藿藿/藿藿_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 200240,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "藿藿/藿藿_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 60584,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "虚照",
+   "en": "Nihilux (Aha)",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "虚照/虚照_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 242226,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "虚照/虚照_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 72968,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "赛飞儿",
+   "en": "Cipher (Cifera)",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "赛飞儿/赛飞儿_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 153610,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "赛飞儿/赛飞儿_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 58612,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "银狼",
+   "en": "Silver Wolf",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "银狼/银狼_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 215874,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "银狼/银狼_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 66782,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "镜流",
+   "en": "Jingliu",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "镜流/镜流_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 194042,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "镜流/镜流_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 59334,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "阮·梅",
+   "en": "Ruan Mei",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "阮·梅/阮·梅_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 172282,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "阮·梅/阮·梅_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 59970,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "阿格莱雅",
+   "en": "Aglaea",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "阿格莱雅/阿格莱雅_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 180838,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "阿格莱雅/阿格莱雅_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 67120,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "雪衣",
+   "en": "Xueyi",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "雪衣/雪衣_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 184240,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "雪衣/雪衣_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 53746,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "霞蝶",
+   "en": "Castorice",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "霞蝶/霞蝶_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 156180,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "霞蝶/霞蝶_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 57966,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "风瑾",
+   "en": "Hyacine (Hyacinthia)",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "风瑾/风瑾_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 197554,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "风瑾/风瑾_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 75038,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "飞霄",
+   "en": "Feixiao",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "飞霄/飞霄_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 187240,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "飞霄/飞霄_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 68118,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "驭空",
+   "en": "Yukong",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "驭空/驭空_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 248728,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "驭空/驭空_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 71000,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "黄泉",
+   "en": "Acheron",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "黄泉/黄泉_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 158974,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "黄泉/黄泉_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 62340,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "黑天鹅",
+   "en": "Black Swan",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "黑天鹅/黑天鹅_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 185662,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "黑天鹅/黑天鹅_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 58428,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.0/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E5%A4%B4%E5%83%8F.webp"
+   }
+  }
+ ]
+}
