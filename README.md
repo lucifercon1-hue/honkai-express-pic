@@ -8,8 +8,8 @@
 ## CDN
 
 ```
-https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/<角色>/<角色>_立绘.webp
-https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/<角色>/<角色>_头像.webp
+https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.3/<角色>/<角色>_立绘.webp
+https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.3/<角色>/<角色>_头像.webp
 ```
 
 路径含中文，请求时用百分号编码（映射表里已编好）。标签地址永久不变，内容更新打新 tag（`v1.1`…）。
