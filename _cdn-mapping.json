@@ -1,11 +1,38 @@
 {
  "repo": "https://github.com/lucifercon1-hue/honkai-express-pic",
- "tag": "v1.1",
- "base_tag": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1",
+ "tag": "v1.2",
+ "base_tag": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2",
  "base_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main",
  "format": "webp q92",
- "count": 43,
+ "count": 61,
  "characters": [
+  {
+   "char": "saber",
+   "en": "Saber (Artoria Pendragon)",
+   "work": "Fate/stay night [Unlimited Blade Works]（联动角色，阿尔托莉雅·潘德拉贡）",
+   "portrait": {
+    "path": "saber/saber_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 175010,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/saber/saber_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/saber/saber_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "saber/saber_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 70180,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/saber/saber_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/saber/saber_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
   {
    "char": "三月七",
    "en": "March 7th",
@@ -18,7 +45,7 @@
     ],
     "bytes": 173118,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -29,7 +56,7 @@
     ],
     "bytes": 63102,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B8%89%E6%9C%88%E4%B8%83/%E4%B8%89%E6%9C%88%E4%B8%83_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -45,7 +72,7 @@
     ],
     "bytes": 188988,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -56,7 +83,7 @@
     ],
     "bytes": 62854,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%B9%B1%E7%A0%B4/%E4%B9%B1%E7%A0%B4_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -72,7 +99,7 @@
     ],
     "bytes": 157512,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -83,7 +110,7 @@
     ],
     "bytes": 61296,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BA%91%E7%92%83/%E4%BA%91%E7%92%83_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -99,7 +126,7 @@
     ],
     "bytes": 168080,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -110,7 +137,7 @@
     ],
     "bytes": 57472,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E4%BD%A9%E6%8B%89/%E4%BD%A9%E6%8B%89_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -126,7 +153,7 @@
     ],
     "bytes": 159548,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -137,8 +164,35 @@
     ],
     "bytes": 57752,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%81%9C%E4%BA%91/%E5%81%9C%E4%BA%91_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "克拉拉",
+   "en": "Clara",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "克拉拉/克拉拉_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 177238,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%85%8B%E6%8B%89%E6%8B%89/%E5%85%8B%E6%8B%89%E6%8B%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%85%8B%E6%8B%89%E6%8B%89/%E5%85%8B%E6%8B%89%E6%8B%89_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "克拉拉/克拉拉_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 67470,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%85%8B%E6%8B%89%E6%8B%89/%E5%85%8B%E6%8B%89%E6%8B%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%85%8B%E6%8B%89%E6%8B%89/%E5%85%8B%E6%8B%89%E6%8B%89_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -153,7 +207,7 @@
     ],
     "bytes": 224220,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -164,7 +218,7 @@
     ],
     "bytes": 74778,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88/%E5%88%BB%E5%BE%8B%E5%BE%B7%E8%8F%88_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -180,7 +234,7 @@
     ],
     "bytes": 193976,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -191,8 +245,35 @@
     ],
     "bytes": 50362,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8D%A1%E5%A4%AB%E5%8D%A1/%E5%8D%A1%E5%A4%AB%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "卡芙卡",
+   "en": "",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "卡芙卡/卡芙卡_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 193976,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%8D%A1%E8%8A%99%E5%8D%A1/%E5%8D%A1%E8%8A%99%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8D%A1%E8%8A%99%E5%8D%A1/%E5%8D%A1%E8%8A%99%E5%8D%A1_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "卡芙卡/卡芙卡_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 50362,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%8D%A1%E8%8A%99%E5%8D%A1/%E5%8D%A1%E8%8A%99%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8D%A1%E8%8A%99%E5%8D%A1/%E5%8D%A1%E8%8A%99%E5%8D%A1_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -207,7 +288,7 @@
     ],
     "bytes": 184810,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -218,7 +299,7 @@
     ],
     "bytes": 60618,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A/%E5%8F%AF%E5%8F%AF%E5%88%A9%E4%BA%9A_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -234,7 +315,7 @@
     ],
     "bytes": 173496,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -245,7 +326,7 @@
     ],
     "bytes": 50936,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A4%A7%E4%B8%BD%E8%8A%B1/%E5%A4%A7%E4%B8%BD%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -261,7 +342,7 @@
     ],
     "bytes": 159178,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -272,8 +353,35 @@
     ],
     "bytes": 58376,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A7%AC%E5%AD%90/%E5%A7%AC%E5%AD%90_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "娜塔莎",
+   "en": "Natasha",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "娜塔莎/娜塔莎_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 175376,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%A8%9C%E5%A1%94%E8%8E%8E/%E5%A8%9C%E5%A1%94%E8%8E%8E_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A8%9C%E5%A1%94%E8%8E%8E/%E5%A8%9C%E5%A1%94%E8%8E%8E_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "娜塔莎/娜塔莎_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 52310,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%A8%9C%E5%A1%94%E8%8E%8E/%E5%A8%9C%E5%A1%94%E8%8E%8E_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%A8%9C%E5%A1%94%E8%8E%8E/%E5%A8%9C%E5%A1%94%E8%8E%8E_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -288,7 +396,7 @@
     ],
     "bytes": 220628,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -299,7 +407,7 @@
     ],
     "bytes": 68654,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%AF%92%E9%B8%A6/%E5%AF%92%E9%B8%A6_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -315,7 +423,7 @@
     ],
     "bytes": 168016,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -326,8 +434,35 @@
     ],
     "bytes": 51652,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "希儿",
+   "en": "Seele",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "希儿/希儿_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 207150,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B8%8C%E5%84%BF/%E5%B8%8C%E5%84%BF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%8C%E5%84%BF/%E5%B8%8C%E5%84%BF_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "希儿/希儿_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 73094,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B8%8C%E5%84%BF/%E5%B8%8C%E5%84%BF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%8C%E5%84%BF/%E5%B8%8C%E5%84%BF_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -342,7 +477,7 @@
     ],
     "bytes": 194918,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -353,8 +488,62 @@
     ],
     "bytes": 72306,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B8%8C%E9%9C%B2%E7%93%A6/%E5%B8%8C%E9%9C%B2%E7%93%A6_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "幻胧",
+   "en": "Phantylia",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail（「毁灭」三柱臣之一，NPC）",
+   "portrait": {
+    "path": "幻胧/幻胧_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 208798,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B9%BB%E8%83%A7/%E5%B9%BB%E8%83%A7_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B9%BB%E8%83%A7/%E5%B9%BB%E8%83%A7_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "幻胧/幻胧_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 71620,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E5%B9%BB%E8%83%A7/%E5%B9%BB%E8%83%A7_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E5%B9%BB%E8%83%A7/%E5%B9%BB%E8%83%A7_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "托帕",
+   "en": "Topaz & Numby",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "托帕/托帕_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 196438,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%89%98%E5%B8%95/%E6%89%98%E5%B8%95_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%89%98%E5%B8%95/%E6%89%98%E5%B8%95_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "托帕/托帕_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 59006,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%89%98%E5%B8%95/%E6%89%98%E5%B8%95_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%89%98%E5%B8%95/%E6%89%98%E5%B8%95_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -369,7 +558,7 @@
     ],
     "bytes": 136344,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -380,8 +569,62 @@
     ],
     "bytes": 49122,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%98%94%E6%B6%9F/%E6%98%94%E6%B6%9F_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "星",
+   "en": "Stelle",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "星/星_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 180592,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%98%9F/%E6%98%9F_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%98%9F/%E6%98%9F_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "星/星_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 69846,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%98%9F/%E6%98%9F_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%98%9F/%E6%98%9F_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "桂乃芬",
+   "en": "Guinaifen",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "桂乃芬/桂乃芬_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 179170,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%A1%82%E4%B9%83%E8%8A%AC/%E6%A1%82%E4%B9%83%E8%8A%AC_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%A1%82%E4%B9%83%E8%8A%AC/%E6%A1%82%E4%B9%83%E8%8A%AC_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "桂乃芬/桂乃芬_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 66190,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%A1%82%E4%B9%83%E8%8A%AC/%E6%A1%82%E4%B9%83%E8%8A%AC_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%A1%82%E4%B9%83%E8%8A%AC/%E6%A1%82%E4%B9%83%E8%8A%AC_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -396,7 +639,7 @@
     ],
     "bytes": 161552,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -407,7 +650,7 @@
     ],
     "bytes": 57822,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%81%E8%90%A4/%E6%B5%81%E8%90%A4_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -423,7 +666,7 @@
     ],
     "bytes": 189832,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -434,8 +677,62 @@
     ],
     "bytes": 67340,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E6%B5%B7%E7%91%9F%E9%9F%B3/%E6%B5%B7%E7%91%9F%E9%9F%B3_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "火花",
+   "en": "Sparxie",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail（自称「真正的火花」）",
+   "portrait": {
+    "path": "火花/火花_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 233310,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%81%AB%E8%8A%B1/%E7%81%AB%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%81%AB%E8%8A%B1/%E7%81%AB%E8%8A%B1_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "火花/火花_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 70514,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%81%AB%E8%8A%B1/%E7%81%AB%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%81%AB%E8%8A%B1/%E7%81%AB%E8%8A%B1_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "灵砂",
+   "en": "Lingsha",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "灵砂/灵砂_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 191790,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%81%B5%E7%A0%82/%E7%81%B5%E7%A0%82_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%81%B5%E7%A0%82/%E7%81%B5%E7%A0%82_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "灵砂/灵砂_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 65890,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%81%B5%E7%A0%82/%E7%81%B5%E7%A0%82_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%81%B5%E7%A0%82/%E7%81%B5%E7%A0%82_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -450,7 +747,7 @@
     ],
     "bytes": 198674,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -461,7 +758,7 @@
     ],
     "bytes": 59482,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%88%BB%E5%85%89/%E7%88%BB%E5%85%89_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -477,7 +774,7 @@
     ],
     "bytes": 186022,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -488,8 +785,35 @@
     ],
     "bytes": 72186,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%8E%B2%E5%8F%AF/%E7%8E%B2%E5%8F%AF_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "白露",
+   "en": "Bailu",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "白露/白露_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 272292,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%99%BD%E9%9C%B2/%E7%99%BD%E9%9C%B2_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%99%BD%E9%9C%B2/%E7%99%BD%E9%9C%B2_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "白露/白露_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 80494,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%99%BD%E9%9C%B2/%E7%99%BD%E9%9C%B2_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%99%BD%E9%9C%B2/%E7%99%BD%E9%9C%B2_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -504,7 +828,7 @@
     ],
     "bytes": 211392,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -515,7 +839,7 @@
     ],
     "bytes": 68084,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9C%9F%E7%8F%A0/%E7%9C%9F%E7%8F%A0_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -531,7 +855,7 @@
     ],
     "bytes": 165928,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -542,7 +866,7 @@
     ],
     "bytes": 60708,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%9F%A5%E6%9B%B4%E9%B8%9F/%E7%9F%A5%E6%9B%B4%E9%B8%9F_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -558,7 +882,7 @@
     ],
     "bytes": 206466,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -569,8 +893,35 @@
     ],
     "bytes": 74032,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%AC%A6%E7%8E%84/%E7%AC%A6%E7%8E%84_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "素裳",
+   "en": "Sushang",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "素裳/素裳_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 198678,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%B4%A0%E8%A3%B3/%E7%B4%A0%E8%A3%B3_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%B4%A0%E8%A3%B3/%E7%B4%A0%E8%A3%B3_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "素裳/素裳_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 70164,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%B4%A0%E8%A3%B3/%E7%B4%A0%E8%A3%B3_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%B4%A0%E8%A3%B3/%E7%B4%A0%E8%A3%B3_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -585,7 +936,7 @@
     ],
     "bytes": 211516,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -596,7 +947,7 @@
     ],
     "bytes": 69116,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BB%AF%E8%8B%B1/%E7%BB%AF%E8%8B%B1_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -612,7 +963,7 @@
     ],
     "bytes": 277162,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -623,7 +974,7 @@
     ],
     "bytes": 86866,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%81/%E7%BC%87%E5%AE%81_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -639,7 +990,7 @@
     ],
     "bytes": 277162,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -650,7 +1001,7 @@
     ],
     "bytes": 86866,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%89/%E7%BC%87%E5%AE%89_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -666,7 +1017,7 @@
     ],
     "bytes": 177436,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -677,8 +1028,35 @@
     ],
     "bytes": 73974,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BC%87%E5%AE%9D/%E7%BC%87%E5%AE%9D_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "翡翠",
+   "en": "Jade",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "翡翠/翡翠_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 205604,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BF%A1%E7%BF%A0/%E7%BF%A1%E7%BF%A0_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BF%A1%E7%BF%A0/%E7%BF%A1%E7%BF%A0_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "翡翠/翡翠_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 70748,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E7%BF%A1%E7%BF%A0/%E7%BF%A1%E7%BF%A0_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E7%BF%A1%E7%BF%A0/%E7%BF%A1%E7%BF%A0_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -693,7 +1071,7 @@
     ],
     "bytes": 177762,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -704,7 +1082,7 @@
     ],
     "bytes": 63542,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%89%BE%E4%B8%9D%E5%A6%B2/%E8%89%BE%E4%B8%9D%E5%A6%B2_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -720,7 +1098,7 @@
     ],
     "bytes": 186152,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -731,7 +1109,7 @@
     ],
     "bytes": 51884,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%99%E4%B8%BD%E8%8E%B2/%E8%8A%99%E4%B8%BD%E8%8E%B2_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -747,7 +1125,7 @@
     ],
     "bytes": 207074,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -758,7 +1136,7 @@
     ],
     "bytes": 76106,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%8A%B1%E7%81%AB/%E8%8A%B1%E7%81%AB_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -774,7 +1152,7 @@
     ],
     "bytes": 200240,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -785,8 +1163,35 @@
     ],
     "bytes": 60584,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%97%BF%E8%97%BF/%E8%97%BF%E8%97%BF_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "虎克",
+   "en": "Hook",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "虎克/虎克_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 199870,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%99%8E%E5%85%8B/%E8%99%8E%E5%85%8B_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%99%8E%E5%85%8B/%E8%99%8E%E5%85%8B_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "虎克/虎克_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 74100,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%99%8E%E5%85%8B/%E8%99%8E%E5%85%8B_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%99%8E%E5%85%8B/%E8%99%8E%E5%85%8B_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -801,7 +1206,7 @@
     ],
     "bytes": 242226,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -812,7 +1217,7 @@
     ],
     "bytes": 72968,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%99%9A%E7%85%A7/%E8%99%9A%E7%85%A7_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -828,7 +1233,7 @@
     ],
     "bytes": 153610,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -839,8 +1244,62 @@
     ],
     "bytes": 58612,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%B5%9B%E9%A3%9E%E5%84%BF/%E8%B5%9B%E9%A3%9E%E5%84%BF_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "远坂凛",
+   "en": "Rin Tohsaka",
+   "work": "Fate/stay night [Unlimited Blade Works]（联动角色）",
+   "portrait": {
+    "path": "远坂凛/远坂凛_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 177428,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%BF%9C%E5%9D%82%E5%87%9B/%E8%BF%9C%E5%9D%82%E5%87%9B_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%BF%9C%E5%9D%82%E5%87%9B/%E8%BF%9C%E5%9D%82%E5%87%9B_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "远坂凛/远坂凛_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 56760,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E8%BF%9C%E5%9D%82%E5%87%9B/%E8%BF%9C%E5%9D%82%E5%87%9B_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E8%BF%9C%E5%9D%82%E5%87%9B/%E8%BF%9C%E5%9D%82%E5%87%9B_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "遐蝶",
+   "en": "",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "遐蝶/遐蝶_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 156180,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%81%90%E8%9D%B6/%E9%81%90%E8%9D%B6_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%81%90%E8%9D%B6/%E9%81%90%E8%9D%B6_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "遐蝶/遐蝶_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 57966,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%81%90%E8%9D%B6/%E9%81%90%E8%9D%B6_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%81%90%E8%9D%B6/%E9%81%90%E8%9D%B6_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -855,7 +1314,7 @@
     ],
     "bytes": 215874,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -866,7 +1325,7 @@
     ],
     "bytes": 66782,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%93%B6%E7%8B%BC/%E9%93%B6%E7%8B%BC_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -882,7 +1341,7 @@
     ],
     "bytes": 194042,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -893,7 +1352,7 @@
     ],
     "bytes": 59334,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%95%9C%E6%B5%81/%E9%95%9C%E6%B5%81_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -909,7 +1368,7 @@
     ],
     "bytes": 172282,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -920,7 +1379,7 @@
     ],
     "bytes": 59970,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%AE%C2%B7%E6%A2%85/%E9%98%AE%C2%B7%E6%A2%85_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -936,7 +1395,7 @@
     ],
     "bytes": 193604,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%98%BF%E5%93%88/%E9%98%BF%E5%93%88_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%98%BF%E5%93%88/%E9%98%BF%E5%93%88_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%BF%E5%93%88/%E9%98%BF%E5%93%88_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -947,7 +1406,7 @@
     ],
     "bytes": 63628,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%98%BF%E5%93%88/%E9%98%BF%E5%93%88_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%98%BF%E5%93%88/%E9%98%BF%E5%93%88_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%BF%E5%93%88/%E9%98%BF%E5%93%88_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -963,7 +1422,7 @@
     ],
     "bytes": 180838,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -974,7 +1433,7 @@
     ],
     "bytes": 67120,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85/%E9%98%BF%E6%A0%BC%E8%8E%B1%E9%9B%85_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -990,7 +1449,7 @@
     ],
     "bytes": 184240,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -1001,62 +1460,62 @@
     ],
     "bytes": 53746,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9B%AA%E8%A1%A3/%E9%9B%AA%E8%A1%A3_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
-   "char": "霞蝶",
-   "en": "Castorice",
+   "char": "青雀",
+   "en": "Qingque",
    "work": "崩坏：星穹铁道 / Honkai: Star Rail",
    "portrait": {
-    "path": "霞蝶/霞蝶_立绘.webp",
+    "path": "青雀/青雀_立绘.webp",
     "size": [
      1216,
      832
     ],
-    "bytes": 156180,
+    "bytes": 150852,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E7%AB%8B%E7%BB%98.webp",
-    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E7%AB%8B%E7%BB%98.webp"
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%9D%92%E9%9B%80/%E9%9D%92%E9%9B%80_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9D%92%E9%9B%80/%E9%9D%92%E9%9B%80_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
-    "path": "霞蝶/霞蝶_头像.webp",
+    "path": "青雀/青雀_头像.webp",
     "size": [
      512,
      512
     ],
-    "bytes": 57966,
+    "bytes": 53100,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E5%A4%B4%E5%83%8F.webp",
-    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9C%9E%E8%9D%B6/%E9%9C%9E%E8%9D%B6_%E5%A4%B4%E5%83%8F.webp"
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%9D%92%E9%9B%80/%E9%9D%92%E9%9B%80_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%9D%92%E9%9B%80/%E9%9D%92%E9%9B%80_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
-   "char": "风瑾",
+   "char": "风堇",
    "en": "Hyacine (Hyacinthia)",
    "work": "崩坏：星穹铁道 / Honkai: Star Rail",
    "portrait": {
-    "path": "风瑾/风瑾_立绘.webp",
+    "path": "风堇/风堇_立绘.webp",
     "size": [
      1216,
      832
     ],
     "bytes": 197554,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E7%AB%8B%E7%BB%98.webp",
-    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E7%AB%8B%E7%BB%98.webp"
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%A3%8E%E5%A0%87/%E9%A3%8E%E5%A0%87_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%8E%E5%A0%87/%E9%A3%8E%E5%A0%87_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
-    "path": "风瑾/风瑾_头像.webp",
+    "path": "风堇/风堇_头像.webp",
     "size": [
      512,
      512
     ],
     "bytes": 75038,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E5%A4%B4%E5%83%8F.webp",
-    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%8E%E7%91%BE/%E9%A3%8E%E7%91%BE_%E5%A4%B4%E5%83%8F.webp"
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%A3%8E%E5%A0%87/%E9%A3%8E%E5%A0%87_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%8E%E5%A0%87/%E9%A3%8E%E5%A0%87_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -1071,7 +1530,7 @@
     ],
     "bytes": 187240,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -1082,7 +1541,7 @@
     ],
     "bytes": 68118,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A3%9E%E9%9C%84/%E9%A3%9E%E9%9C%84_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -1098,7 +1557,7 @@
     ],
     "bytes": 248728,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -1109,7 +1568,7 @@
     ],
     "bytes": 71000,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%A9%AD%E7%A9%BA/%E9%A9%AD%E7%A9%BA_%E5%A4%B4%E5%83%8F.webp"
    }
   },
@@ -1125,7 +1584,7 @@
     ],
     "bytes": 158974,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -1136,8 +1595,35 @@
     ],
     "bytes": 62340,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%84%E6%B3%89/%E9%BB%84%E6%B3%89_%E5%A4%B4%E5%83%8F.webp"
+   }
+  },
+  {
+   "char": "黑塔",
+   "en": "Herta",
+   "work": "崩坏：星穹铁道 / Honkai: Star Rail",
+   "portrait": {
+    "path": "黑塔/黑塔_立绘.webp",
+    "size": [
+     1216,
+     832
+    ],
+    "bytes": 193006,
+    "alpha": true,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%BB%91%E5%A1%94/%E9%BB%91%E5%A1%94_%E7%AB%8B%E7%BB%98.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%91%E5%A1%94/%E9%BB%91%E5%A1%94_%E7%AB%8B%E7%BB%98.webp"
+   },
+   "avatar": {
+    "path": "黑塔/黑塔_头像.webp",
+    "size": [
+     512,
+     512
+    ],
+    "bytes": 64484,
+    "alpha": false,
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%BB%91%E5%A1%94/%E9%BB%91%E5%A1%94_%E5%A4%B4%E5%83%8F.webp",
+    "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%91%E5%A1%94/%E9%BB%91%E5%A1%94_%E5%A4%B4%E5%83%8F.webp"
    }
   },
   {
@@ -1152,7 +1638,7 @@
     ],
     "bytes": 185662,
     "alpha": true,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E7%AB%8B%E7%BB%98.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E7%AB%8B%E7%BB%98.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E7%AB%8B%E7%BB%98.webp"
    },
    "avatar": {
@@ -1163,7 +1649,7 @@
     ],
     "bytes": 58428,
     "alpha": false,
-    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.1/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E5%A4%B4%E5%83%8F.webp",
+    "cdn": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@v1.2/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E5%A4%B4%E5%83%8F.webp",
     "cdn_branch": "https://cdn.jsdelivr.net/gh/lucifercon1-hue/honkai-express-pic@main/%E9%BB%91%E5%A4%A9%E9%B9%85/%E9%BB%91%E5%A4%A9%E9%B9%85_%E5%A4%B4%E5%83%8F.webp"
    }
   }
